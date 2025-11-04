@@ -1,0 +1,42 @@
+{
+  "name": "Shiroi Staked SOL",
+  "symbol": "SHRSOL",
+  "description": "Stake SOL. Stay Liquid. Earn More. Shiroi Staked SOL is a liquid staking token that represents your staked SOL in the Shiroi Stake Pool. Earn staking rewards while maintaining liquidity.",
+  "image": "https://i.ibb.co/Vcv4JwP8/shiroi-512.jpg",
+  "external_url": "https://shiroi.io",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Liquid Staking Token"
+    },
+    {
+      "trait_type": "Network",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Protocol",
+      "value": "SPL Stake Pool"
+    },
+    {
+      "trait_type": "Utility",
+      "value": "Staking Rewards"
+    }
+  ],
+  "properties": {
+    "category": "token",
+    "files": [
+      {
+        "uri": "https://i.ibb.co/Vcv4JwP8/shiroi-512.jpg",
+        "type": "image/png"
+      }
+    ]
+  },
+  "tags": [
+    "liquid-staking",
+    "solana",
+    "lst",
+    "staking",
+    "defi",
+    "shiroi"
+  ]
+}
